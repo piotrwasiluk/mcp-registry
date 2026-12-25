@@ -1,0 +1,24 @@
+name: searchly
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - seo
+    - aeo
+    - ai-search
+    - analytics
+    - remote
+about:
+  title: Searchly
+  description: Track how AI assistants mention and cite your brand across ChatGPT, Perplexity, Gemini, Claude, Copilot, and Google AI Overviews.
+  icon: https://www.trysearchly.com/assets/searchly-logo-512.png
+remote:
+  transport_type: streamable-http
+  url: https://app.trysearchly.com/api/mcp
+oauth:
+  - provider: searchly
+    secret: searchly.personal_access_token
+    env: SEARCHLY_PERSONAL_ACCESS_TOKEN
